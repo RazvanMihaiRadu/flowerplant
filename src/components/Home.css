@@ -1,0 +1,34 @@
+/* styles for hero video on Home page */
+.home-hero {
+  position: relative;
+  width: 100%;
+  /* allow section to grow if content exceeds viewport height */
+  min-height: 100vh;
+  /* keeps video clipped but lets container expand */
+  overflow: hidden;
+  /* no border around hero area */
+  border: none;
+}
+
+
+.hero-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  /* video behind the text and page elements */
+  z-index: -1;
+  border: none;
+}
+
+
+.hero-content {
+  position: relative;
+  /* allow footer to overlay when scrolling */
+  z-index: 0; 
+  color: white;
+  text-align: center;
+  padding-top: 40vh;
+}

@@ -1,0 +1,103 @@
+/* Form Container */
+.form-container {
+  margin: 0 auto 30px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #004f0c;
+  max-width: 600px;
+  width: 90%;
+}
+
+/* Form Group */
+.form-group {
+  margin-bottom: 15px;
+}
+
+/* Form Inputs and Selects */
+.form-group label {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  font-size: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-family: inherit;
+}
+
+.form-group textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  font-size: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-family: inherit;
+}
+
+/* Button Group */
+.button-group {
+  display: flex;
+  gap: 10px;
+}
+
+/* Form Buttons */
+.form-button {
+  padding: 10px 20px;
+  cursor: pointer;
+  background-color: #2c5f2d;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.form-button:hover {
+  background-color: #224a24;
+}
+
+.cancel-button {
+  padding: 10px 20px;
+  cursor: pointer;
+  background-color: #666;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.cancel-button:hover {
+  background-color: #555;
+}
+
+/* Page title centered to match form width */
+.page > h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Plant Collection */
+.plant-collection h3 {
+  margin-top: 30px;
+  margin-bottom: 20px;
+  color: #2c5f2d;
+}
+
+.plants-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+/* MyPlants background color */
+.myplants-page {
+  background-color: #242424;
+}
